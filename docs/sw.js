@@ -1,7 +1,7 @@
 // Keeps Brightbug working offline. The version comes from the app's contents, so every change
 // to the app makes a new one, and phones replace their saved copy the next time they are online.
 // Other sites can share this address, so only caches named brightbug- are ever touched.
-const NAME = 'brightbug-c9dd88defd';
+const NAME = 'brightbug-cc2387c453';
 const FILES = ['./', 'manifest.webmanifest', 'icons/192.png', 'icons/512.png', 'icons/maskable.png', 'icons/apple.png'];
 
 addEventListener('install', e => e.waitUntil((async () => {

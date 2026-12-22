@@ -26,7 +26,7 @@ const EXERCISES = {
   ['blank', 'Artifacts are things that ___ builds beside the chat.', ['Claude', 'ChatGPT', 'Gemini'], 0, 'You will make your own on Day 9.']],
 'astra': [
   ['tf', 'Project Astra is an app you can buy.', false, 'It is a Google research project, tested by a limited number of people.'],
-  ['blank', 'The part of Astra you can use today is Gemini ___.', ['Live', 'Pro', 'Vision'], 0, 'It is the talking mode in the Gemini phone app.'],
+  ['blank', 'The part of Project Astra you can use today is Gemini ___.', ['Live', 'Pro', 'Vision'], 0, 'It is the talking mode in the Gemini phone app.'],
   ['sort', 'A new AI tool appears. Good sign, or warning sign?', ['Good sign', 'Warning sign'], [["You are on the maker's own website", 0], ['An app called "Astra Pro" is for sale', 1], ['It says clearly what it does with your information', 0], ['Nothing says which company made it', 1]], 'Ask who makes it, what it can see, and what it does with your information.']],
 'sign-up': [
   ['pairs', 'Match each tool to its real address.', [['Claude', 'claude.ai'], ['ChatGPT', 'chatgpt.com'], ['Gemini', 'gemini.google.com']], 'Type the address yourself and you will not land on a copy.'],
