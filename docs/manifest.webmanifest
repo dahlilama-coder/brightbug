@@ -1,0 +1,27 @@
+{
+  "name": "Brightbug: learn AI",
+  "short_name": "Brightbug",
+  "description": "Learn Claude, ChatGPT, Gemini, GitHub and staying safe online, one short lesson at a time.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffd12e",
+  "theme_color": "#ffd12e",
+  "categories": ["education"],
+  "icons": [
+    { "src": "icons/192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "screens/learn.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "Your route, one short lesson at a time" },
+    { "src": "screens/question.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "Quick questions with an answer you can learn from" },
+    { "src": "screens/news.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "News about new AI models, in plain words" },
+    { "src": "screens/computer.png", "sizes": "1280x800", "type": "image/png", "form_factor": "wide", "label": "Brightbug on a computer" }
+  ],
+  "shortcuts": [
+    { "name": "Review", "url": "./#review" },
+    { "name": "AI news", "url": "./#news" }
+  ]
+}

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Brightbug</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Learn Claude, ChatGPT, Gemini, GitHub and staying safe online, one short lesson at a time.">
+<meta name="theme-color" content="#ffd12e">
+<!--web-->
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple.png">
+<meta name="apple-mobile-web-app-title" content="Brightbug">
+<meta property="og:title" content="Brightbug: learn AI, one short lesson at a time">
+<meta property="og:description" content="Free lessons on Claude, ChatGPT, Gemini, GitHub and staying safe online. Works on your phone, even offline.">
+<!--/web-->
+<!--windows--><link rel="icon" href="brightbug.ico"><!--/windows-->
+<style>
+/*{{styles}}*/
+</style>
+<script>
+// If the app itself fails to start, say so instead of leaving a blank window.
+addEventListener('error', () => {
+  const boot = document.getElementById('boot');
+  if (boot) boot.innerHTML = '<h1>Brightbug could not start</h1><p>Close it and open it again. If that does not help, update your browser, or on a Windows computer run Install again. Your saved progress has not been changed.</p>';
+});
+</script>
+</head>
+<body>
+<svg hidden>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></symbol>
+  <symbol id="i-cross" viewBox="0 0 24 24"><path d="M6.500 6.500l11 11M17.500 6.500l-11 11"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8.500 6.500v11l9-5.500z"/></symbol>
+  <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="18.500" r="2.500"/><circle cx="18" cy="5.500" r="2.500"/><path d="M8.500 18.500H16a3.250 3.250 0 000-6.500H8a3.250 3.250 0 010-6.500h7.500"/></symbol>
+  <symbol id="i-again" viewBox="0 0 24 24"><path d="M4.500 12a7.500 7.500 0 107.500-7.500H6.500M10 1L6.500 4.500 10 8"/></symbol>
+  <symbol id="i-news" viewBox="0 0 24 24"><path d="M12 3.500l2 5.500 5.500 2-5.500 2-2 5.500-2-5.500-5.500-2 5.500-2zM19 16.500v4M17 18.500h4"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-words" viewBox="0 0 24 24"><path d="M12 6.500C10 5 7 4.500 4 4.500v14c3 0 6 .5 8 2 2-1.500 5-2 8-2v-14c-3 0-6 .5-8 2zM12 6.500v14"/></symbol>
+  <symbol id="i-progress" viewBox="0 0 24 24"><path d="M5 20v-6M12 20V4M19 20v-10"/></symbol>
+  <symbol id="i-about" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="M12 11.500v4.500M12 8v.01"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4.500L3.500 19h17zM12 10.500v4M12 16.800v.01"/></symbol>
+  <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9.500v5h3.500l5 4v-13l-5 4zM16 9.200a4 4 0 010 5.600M18.700 6.500a7.800 7.800 0 010 11"/></symbol>
+  <symbol id="i-mute" viewBox="0 0 24 24"><path d="M4 9.500v5h3.500l5 4v-13l-5 4zM16.500 9.700l4.600 4.600M21.100 9.700l-4.600 4.600"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7a2 2 0 002 2h3"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 14.500v-12M8 6l4-4 4 4M8 10H6v11.500h12V10h-2"/></symbol>
+  <symbol id="i-add" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8.500v7M8.500 12h7"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M12 5v.01M12 12v.01M12 19v.01" stroke-width="4"/></symbol>
+  <symbol id="wordmark" viewBox="0 0 582 140"><path d="M14 14V100H40a24 24 0 000-47H14M14 53H37a19.500 19.500 0 000-39H14M94 47V100M94 70c3-17 13-25 26-23M148 49V100M219.500 48V106c0 26-34 30-44 12M219.500 73a21 25 0 10-42 0 21 25 0 1042 0M250 14V100M250 72c0-32 41-34 41 0V100M331 22V80c0 14 8 20 20 19M319 48H347M381 14V100M381 74a21 25 0 1042 0 21 25 0 10-42 0M453 48V76c0 32 41 32 41 0V48M494 48V100M566.500 48V106c0 26-34 30-44 12M566.500 73a21 25 0 10-42 0 21 25 0 1042 0"/><circle cx="148" cy="15" r="15" stroke="none" style="fill:var(--glow,var(--sun))"/></symbol>
+</svg>
+
+<div class="app">
+  <aside id="side" aria-label="Menu">
+    <div class="brand"><svg class="mark" viewBox="0 0 582 140" role="img" aria-label="Brightbug"><use href="#wordmark"/></svg></div>
+    <nav aria-label="Pages">
+      <button data-view="learn"><svg class="i"><use href="#i-route"/></svg>Learn</button>
+      <button data-view="review"><svg class="i"><use href="#i-again"/></svg>Review<span class="badge" id="waiting" hidden></span></button>
+      <button data-view="news"><svg class="i"><use href="#i-news"/></svg>News<span class="badge" id="unread" hidden></span></button>
+      <button data-view="words"><svg class="i"><use href="#i-words"/></svg>Words</button>
+      <button data-view="progress"><svg class="i"><use href="#i-progress"/></svg>Progress</button>
+      <button data-view="about" class="wide"><svg class="i"><use href="#i-about"/></svg>About</button>
+    </nav>
+    <div class="overall"><p id="total"></p><div class="bar"><b id="totalbar"></b></div></div>
+  </aside>
+
+  <main id="main">
+    <div id="notice" role="alert" hidden></div>
+    <header id="top" hidden>
+      <button class="icon" id="leave" aria-label="Save my place and close"><svg class="i"><use href="#i-cross"/></svg></button>
+      <div class="bar" role="progressbar" aria-label="This round" aria-valuemin="0" aria-valuemax="100"><b id="steps"></b></div>
+      <p id="count"></p>
+      <button class="icon" id="sound" aria-label="Sounds"></button>
+    </header>
+    <div id="view"><div id="boot"><p>Opening Brightbug</p><div class="ghost"></div><div class="ghost"></div><div class="ghost"></div><noscript><p>Brightbug needs JavaScript. Turn it on in your browser settings, then open it again.</p></noscript></div></div>
+    <footer id="bar" hidden><div>
+      <span id="guide"></span>
+      <button class="btn" id="prev"><svg class="i"><use href="#i-left"/></svg>Back</button>
+      <p id="say" aria-live="polite"></p>
+      <button class="btn primary" id="go"></button>
+    </div></footer>
+  </main>
+</div>
+<input type="file" id="file" accept=".json,application/json" hidden>
+
+<script>
+/*{{lessons}}*/
+</script>
+<script>
+/*{{exercises}}*/
+</script>
+<script>
+{
+/*{{labs}}*/
+/*{{questions}}*/
+/*{{mascot}}*/
+/*{{sounds}}*/
+/*{{news}}*/
+/*{{phone}}*/
+/*{{app}}*/
+}
+</script>
+</body>
+</html>

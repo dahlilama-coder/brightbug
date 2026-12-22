@@ -1,0 +1,40 @@
+BRIGHTBUG: HOW TO INSTALL AND OPEN
+
+First time on this computer
+1. Open the "AI Course" folder.
+2. Double-click "Install" (it may show as "Install.cmd").
+   If Windows shows a warning, check that this is the file you were given,
+   then choose "More info" and "Run anyway".
+3. Brightbug opens, and its icon appears on your desktop. If you had the
+   older "AI Course" icon, this one takes its place. Your progress stays.
+
+On another Windows profile
+1. Sign in to that profile.
+2. Press the Windows key and R together, type  C:\Users\Public\AI Course
+   and press Enter.
+3. Double-click "Install". The icon appears on that profile's desktop.
+
+Every time after that
+Double-click the Brightbug icon. Lessons take a few minutes each, and your
+place is saved as you go.
+
+On a phone
+Brightbug needs its own web address for this. Once it has one:
+- iPhone: open the address in Safari, tap Share (it may be behind the three
+  dots), then "Add to Home Screen", then "Add".
+- Android: open the address in Chrome and tap "Install".
+It then opens like any other app, and the lessons work without the internet.
+
+Good to know
+- Each Windows profile and each phone keeps its own progress.
+- To move progress, choose "Progress", then "Save a backup". On the other
+  one, use "Open a backup".
+- The lessons work without the internet. News, and practicing in Claude,
+  ChatGPT, Gemini or GitHub, need it.
+- To turn sounds off, use the speaker button at the top of a lesson, or the
+  setting on the Progress page.
+- After an update, close the Brightbug window and open it again.
+
+To remove it
+Delete the Brightbug icon. To remove it for every profile, also delete the
+folder C:\Users\Public\AI Course.
