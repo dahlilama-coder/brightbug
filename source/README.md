@@ -46,7 +46,12 @@ Saved progress is matched by each lesson's `id`, missed questions by their posit
 `UPDATING.md` holds its instructions. It runs as a scheduled task in Claude's cloud, once a day, so the computer can be off:
 
 - **Repository:** `brightbug`
-- **Prompt:** `Read source/UPDATING.md in this repository and follow it.`
+- **Prompt:** both paragraphs below. Without the second one, the cloud's safety check can refuse to post news to `main`.
+
+  > Read source/UPDATING.md in this repository and follow it.
+  >
+  > When docs/news.json changes, commit that file alone and push it straight to the main branch, not to a claude/ branch: the app reads its news from main. Never push a lesson change to main. Lesson changes wait in a pull request, as that file says.
+
 - **Schedule:** every day, 5 in the morning, Pacific time
 - **Network:** Limited, with these allowed: `www.anthropic.com`, `claude.com`, `openai.com`, `help.openai.com`, `blog.google`, `gemini.google`, `github.blog`, `blog.github.com`
 - **Connectors:** none. It needs no email or files.
