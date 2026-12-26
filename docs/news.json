@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "newest": [
     { "tool": "Claude", "model": "Opus 5.6 and Sonnet 5.6", "note": "The free plan now uses Sonnet 5.6. Paid plans have both.", "date": "2026-12-21", "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" },
     { "tool": "ChatGPT", "model": "GPT-6.3 Astra", "note": "Coming to paid plans in stages.", "date": "2026-12-11", "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes" },
